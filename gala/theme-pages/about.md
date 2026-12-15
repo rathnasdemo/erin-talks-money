@@ -1,22 +1,22 @@
 ---
 schemaId: urn:gala:schema:content-frontmatter:2.0.0
-schemaVersion: "2.0.0"
-id: 00000000-0000-7000-8000-000000000011
+schemaVersion: 2.0.0
+id: 01a27a48-4f03-7818-b27e-17968ceee085
 kind: page
 title: About
 language: en-US
 authors:
-  - 00000000-0000-7000-8000-000000000002
+- 01a27a48-4f03-7b8e-acb4-f6028cf4b41f
 tags: []
 status: published
-createdAt: "2026-09-27T00:00:00.000Z"
-publishedAt: "2026-09-27T00:00:00.000Z"
+createdAt: '2026-12-15T15:18:08.899Z'
+publishedAt: '2026-12-15T15:18:08.899Z'
 slug: about
 redirects: []
 extensions: {}
 ---
 
-PLACEHOLDER-SITE-TITLE is written by PLACEHOLDER-AUTHOR-NAME.
+Erin Talks Money | Erin Moriarity is written by Erin Talks Money.
 
 It is created and published with Galascribe, while its Markdown content and
 publication settings remain in this repository.
